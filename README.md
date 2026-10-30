@@ -18,6 +18,11 @@ contains no source names, no column names, and no join keys. All of that lives i
 agent. Strands is the concrete SDK on screen, but the pattern is model- and
 framework-agnostic.
 
+## Watch the walkthrough
+
+▶ [Watch on YouTube](https://youtu.be/oi4S1INO6Jk) — a recorded walkthrough of
+this sample: the prototype trap, the governed semantic layer, and the eval.
+
 ## Architecture — four layers
 
 A question enters at the top and flows down; each layer depends only on the layer
